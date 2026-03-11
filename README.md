@@ -79,6 +79,19 @@ REACT_APP_API_URL=http://localhost:8000/api
 REACT_APP_STRIPE_PUBLISHABLE_KEY=your-stripe-publishable
 ```
 
+## Vercel Deployment (Frontend)
+
+The frontend is configured for deployment on Vercel:
+
+1. **Connect your GitHub repo** to [Vercel](https://vercel.com)
+2. **Set Root Directory** to `frontend` (Project Settings → General)
+3. **Add Environment Variable** (Project Settings → Environment Variables):
+   - `REACT_APP_API_URL` = Your backend API URL (e.g., `https://your-api.railway.app/api`)
+
+4. **Deploy** — Vercel will auto-deploy on push to main.
+
+> **Note:** The Django backend must be deployed separately (e.g., Railway, Render, or Heroku). Vercel only hosts the React frontend.
+
 ## Legal Compliance
 
 This platform includes:
