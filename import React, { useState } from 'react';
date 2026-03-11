@@ -1,0 +1,16 @@
+// This file has been moved to the correct location: frontend/src/pages/Dashboard/VideoUploadPage.js
+// Please use that file instead. This file should be deleted.
+
+import React from 'react';
+
+const RedirectNotice = () => {
+    return (
+        <div style={{ padding: '20px', textAlign: 'center' }}>
+            <h2>File Moved</h2>
+            <p>This component has been moved to: <code>frontend/src/pages/Dashboard/VideoUploadPage.js</code></p>
+            <p>Please use the correct file location.</p>
+        </div>
+    );
+};
+
+export default RedirectNotice;

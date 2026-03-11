@@ -1,0 +1,16 @@
+import axios from 'axios';
+
+const api = axios.create({
+  baseURL: 'http://localhost:8000/api',
+  timeout: 300000,
+});
+
+export const uploadVideo = (data) => {
+  return api.post('/videos/upload/', data, {
+    headers: {
+      // Don't set Content-Type here!
+    },
+  });
+};
+
+// ...existing code...
